@@ -5,16 +5,16 @@
     "icon": "https://cdn.jsdelivr.net/gh/invoicetronic/status@main/logo.svg",
     "slug": "api",
     "status": "up",
-    "uptime": "99.97%",
+    "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.97%",
-    "time": 624,
-    "timeDay": 394,
-    "timeWeek": 496,
-    "timeMonth": 553,
-    "timeYear": 624,
+    "uptimeYear": "99.98%",
+    "time": 623,
+    "timeDay": 393,
+    "timeWeek": 497,
+    "timeMonth": 548,
+    "timeYear": 623,
     "dailyMinutesDown": {
       "2026-04-02": 109
     }
@@ -31,9 +31,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.97%",
     "time": 1219,
-    "timeDay": 1097,
-    "timeWeek": 1241,
-    "timeMonth": 1403,
+    "timeDay": 1122,
+    "timeWeek": 1237,
+    "timeMonth": 1394,
     "timeYear": 1219,
     "dailyMinutesDown": {
       "2026-04-02": 108
@@ -51,9 +51,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 1451,
-    "timeDay": 1255,
-    "timeWeek": 1443,
-    "timeMonth": 1626,
+    "timeDay": 1344,
+    "timeWeek": 1447,
+    "timeMonth": 1617,
     "timeYear": 1451,
     "dailyMinutesDown": {
       "2026-04-02": 103
@@ -71,9 +71,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 455,
-    "timeDay": 361,
-    "timeWeek": 413,
-    "timeMonth": 493,
+    "timeDay": 353,
+    "timeWeek": 409,
+    "timeMonth": 488,
     "timeYear": 455,
     "dailyMinutesDown": {
       "2026-04-02": 101
